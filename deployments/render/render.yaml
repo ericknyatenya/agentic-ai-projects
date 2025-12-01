@@ -1,0 +1,8 @@
+# Render deployment configuration stub
+# Deploy to Render by connecting this repo and setting build command:
+# pip install -r requirements.txt
+# And start command:
+# uvicorn api.agent_api:app --host 0.0.0.0 --port $PORT
+
+name: agentic-ai-projects
+runtime: python-3.10
